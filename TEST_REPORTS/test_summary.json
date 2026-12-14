@@ -1,0 +1,14 @@
+{
+  "execution_timestamp": "2026-12-11T22:41:24+08:00",
+  "test_cases": 64,
+  "total": 64,
+  "passed": 64,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 263.354,
+  "pass_rate_percent_excluding_skipped": 100.0,
+  "target": "https://www.saucedemo.com/",
+  "browser": "Chrome (Selenium WebDriver)",
+  "cross_browser_note": "Firefox was not detected; only Chrome was run."
+}
